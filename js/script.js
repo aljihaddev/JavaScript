@@ -1,4 +1,4 @@
-alert("JavaScript Connected")
+alert("JavaScript is Connected")
 
 // ==================================================
 
